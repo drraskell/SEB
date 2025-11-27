@@ -1,0 +1,3041 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>additionalDictionaries</key>
+    <array></array>
+    <key>additionalResources</key>
+    <array></array>
+    <key>allowApplicationLog</key>
+    <false />
+    <key>allowAudioCapture</key>
+    <false />
+    <key>allowBrowsingBackForward</key>
+    <true />
+    <key>allowCustomDownUploadLocation</key>
+    <false />
+    <key>allowDeveloperConsole</key>
+    <false />
+    <key>allowDictation</key>
+    <false />
+    <key>allowDictionaryLookup</key>
+    <false />
+    <key>allowDisplayMirroring</key>
+    <false />
+    <key>allowDownloads</key>
+    <true />
+    <key>allowDownUploads</key>
+    <true />
+    <key>allowedDisplayBuiltin</key>
+    <true />
+    <key>allowedDisplayBuiltinEnforce</key>
+    <false />
+    <key>allowedDisplaysIgnoreFailure</key>
+    <true />
+    <key>allowedDisplaysMaxNumber</key>
+    <integer>2</integer>
+    <key>allowFind</key>
+    <true />
+    <key>allowFlashFullscreen</key>
+    <false />
+    <key>allowPDFPlugIn</key>
+    <false />
+    <key>allowPDFReaderToolbar</key>
+    <true />
+    <key>allowPreferencesWindow</key>
+    <false />
+    <key>allowPrint</key>
+    <false />
+    <key>allowQuit</key>
+    <true />
+    <key>allowScreenSharing</key>
+    <false />
+    <key>allowSiri</key>
+    <false />
+    <key>allowSpellCheck</key>
+    <true />
+    <key>allowSpellCheckDictionary</key>
+    <array></array>
+    <key>allowStickyKeys</key>
+    <false />
+    <key>allowSwitchToApplications</key>
+    <false />
+    <key>allowUploads</key>
+    <true />
+    <key>allowUserAppFolderInstall</key>
+    <false />
+    <key>allowVideoCapture</key>
+    <false />
+    <key>allowVirtualMachine</key>
+    <false />
+    <key>allowWlan</key>
+    <false />
+    <key>audioControlEnabled</key>
+    <true />
+    <key>audioMute</key>
+    <false />
+    <key>audioSetVolumeLevel</key>
+    <false />
+    <key>audioVolumeLevel</key>
+    <integer>25</integer>
+    <key>backgroundOpenSEBConfig</key>
+    <false />
+    <key>batteryChargeThresholdCritical</key>
+    <real>0.1</real>
+    <key>batteryChargeThresholdLow</key>
+    <real>0.2</real>
+    <key>blacklistURLFilter</key>
+    <string>^.*?:\/\/((((.*?\.openai\.com)|(.*?\..*?\.openai\.com)))|(((.*?\.openai\.com)|(.*?\..*?\.openai\.com))\/.*?))(()|(\?.*?))$;^.*?:\/\/((((.*?\.r-project\.org)|(.*?\..*?\.r-project\.org)))|(((.*?\.r-project\.org)|(.*?\..*?\.r-project\.org))\/.*?))(()|(\?.*?))$;^https:\/\/((glasgow-stats-l1-l2\.github\.io)|(.*?\.glasgow-stats-l1-l2\.github\.io))\/((/.*?)|(/.*?))(()|(\?.*?))$;^https:\/\/((vimeo\.com)|(.*?\.vimeo\.com))\/((/.*?)|(/.*?))(()|(\?.*?))$;^https:\/\/((das-stats5085\.github\.io)|(.*?\.das-stats5085\.github\.io))\/((/.*?)|(/.*?))(()|(\?.*?))$;^https:\/\/((((read\.kortext\.com)|(.*?\.read\.kortext\.com)))|(((read\.kortext\.com)|(.*?\.read\.kortext\.com))\/.*?))(()|(\?.*?))$;^https:\/\/((app\.kortext\.com)|(.*?\.app\.kortext\.com))\/((/.*?)|(/.*?))(()|(\?.*?))$;^https:\/\/((chatgpt\.com)|(.*?\.chatgpt\.com))\/((/.*?)|(/.*?))(()|(\?.*?))$;^https://gla.ac.uk.*;^https://www.gla.ac.uk.*</string>
+    <key>blockPopUpWindows</key>
+    <false />
+    <key>browserExamKey</key>
+    <string />
+    <key>browserMessagingPingTime</key>
+    <integer>120000</integer>
+    <key>browserMessagingSocket</key>
+    <string>ws://localhost:8706</string>
+    <key>browserScreenKeyboard</key>
+    <false />
+    <key>browserShowFileSystemElementPath</key>
+    <true />
+    <key>browserURLSalt</key>
+    <true />
+    <key>browserUserAgent</key>
+    <string />
+    <key>browserUserAgentMac</key>
+    <integer>0</integer>
+    <key>browserUserAgentMacCustom</key>
+    <string />
+    <key>browserUserAgentWinDesktopMode</key>
+    <integer>0</integer>
+    <key>browserUserAgentWinDesktopModeCustom</key>
+    <string />
+    <key>browserUserAgentWinTouchMode</key>
+    <integer>0</integer>
+    <key>browserUserAgentWinTouchModeCustom</key>
+    <string />
+    <key>browserUserAgentWinTouchModeIPad</key>
+    <string>Mozilla/5.0 (iPad; CPU OS 11_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/11.3 Mobile/15E216 Safari/605.1.15</string>
+    <key>browserViewMode</key>
+    <integer>0</integer>
+    <key>browserWindowAllowAddressBar</key>
+    <false />
+    <key>browserWindowAllowReload</key>
+    <true />
+    <key>browserWindowShowURL</key>
+    <integer>3</integer>
+    <key>browserWindowTitleSuffix</key>
+    <string />
+    <key>chooseFileToUploadPolicy</key>
+    <integer>0</integer>
+    <key>clipboardPolicy</key>
+    <integer>0</integer>
+    <key>createNewDesktop</key>
+    <true />
+    <key>detectStoppedProcess</key>
+    <true />
+    <key>disableSessionChangeLockScreen</key>
+    <false />
+    <key>displayAlwaysOn</key>
+    <true />
+    <key>downloadAndOpenSebConfig</key>
+    <false />
+    <key>downloadDirectoryOSX</key>
+    <string>~/Downloads</string>
+    <key>downloadDirectoryWin</key>
+    <string>%USERPROFILE%\Downloads</string>
+    <key>downloadPDFFiles</key>
+    <false />
+    <key>embeddedCertificates</key>
+    <array></array>
+    <key>enableAltEsc</key>
+    <false />
+    <key>enableAltF4</key>
+    <false />
+    <key>enableAltMouseWheel</key>
+    <true />
+    <key>enableAltTab</key>
+    <true />
+    <key>enableAppSwitcherCheck</key>
+    <true />
+    <key>enableBrowserWindowToolbar</key>
+    <false />
+    <key>enableChromeNotifications</key>
+    <false />
+    <key>enableCtrlEsc</key>
+    <false />
+    <key>enableCursorVerification</key>
+    <true />
+    <key>enableEsc</key>
+    <true />
+    <key>enableF1</key>
+    <true />
+    <key>enableF10</key>
+    <true />
+    <key>enableF11</key>
+    <true />
+    <key>enableF12</key>
+    <true />
+    <key>enableF2</key>
+    <true />
+    <key>enableF3</key>
+    <true />
+    <key>enableF4</key>
+    <true />
+    <key>enableF5</key>
+    <true />
+    <key>enableF6</key>
+    <true />
+    <key>enableF7</key>
+    <true />
+    <key>enableF8</key>
+    <true />
+    <key>enableF9</key>
+    <true />
+    <key>enableFindPrinter</key>
+    <false />
+    <key>enableJava</key>
+    <false />
+    <key>enableJavaScript</key>
+    <true />
+    <key>enableLogging</key>
+    <true />
+    <key>enableMiddleMouse</key>
+    <false />
+    <key>enablePlugIns</key>
+    <true />
+    <key>enablePrintScreen</key>
+    <false />
+    <key>enablePrivateClipboard</key>
+    <true />
+    <key>enableRightMouse</key>
+    <true />
+    <key>enableSebBrowser</key>
+    <true />
+    <key>enableSessionVerification</key>
+    <false />
+    <key>enableStartMenu</key>
+    <false />
+    <key>enableTouchExit</key>
+    <false />
+    <key>enableURLContentFilter</key>
+    <false />
+    <key>enableURLFilter</key>
+    <false />
+    <key>enableWindowsUpdate</key>
+    <false />
+    <key>enableZoomPage</key>
+    <true />
+    <key>enableZoomText</key>
+    <true />
+    <key>examKeySalt</key>
+    <data>3HCBrraYCU2gIRonmW1nWtSyt8lRpKAFjuZXbyGqQX4=</data>
+    <key>examSessionClearCookiesOnEnd</key>
+    <true />
+    <key>examSessionClearCookiesOnStart</key>
+    <true />
+    <key>examSessionReconfigureAllow</key>
+    <false />
+    <key>examSessionReconfigureConfigURL</key>
+    <string />
+    <key>exitKey1</key>
+    <integer>2</integer>
+    <key>exitKey2</key>
+    <integer>10</integer>
+    <key>exitKey3</key>
+    <integer>5</integer>
+    <key>forceAppFolderInstall</key>
+    <true />
+    <key>hashedAdminPassword</key>
+    <string>76100D33D503927399B6116ACF23F23A12EB6230AA5AEF4FEBAF2AD6647C5607</string>
+    <key>hashedQuitPassword</key>
+    <string>35a9e381b1a27567549b5f8a6f783c167ebf809f1c4d6a9e367240484d8ce281</string>
+    <key>hideBrowserWindowToolbar</key>
+    <false />
+    <key>hookKeys</key>
+    <true />
+    <key>ignoreExitKeys</key>
+    <true />
+    <key>insideSebEnableChangeAPassword</key>
+    <false />
+    <key>insideSebEnableEaseOfAccess</key>
+    <false />
+    <key>insideSebEnableLockThisComputer</key>
+    <false />
+    <key>insideSebEnableLogOff</key>
+    <false />
+    <key>insideSebEnableNetworkConnectionSelector</key>
+    <false />
+    <key>insideSebEnableShutDown</key>
+    <false />
+    <key>insideSebEnableStartTaskManager</key>
+    <false />
+    <key>insideSebEnableSwitchUser</key>
+    <false />
+    <key>insideSebEnableVmWareClientShade</key>
+    <false />
+    <key>killExplorerShell</key>
+    <false />
+    <key>lockOnMessageSocketClose</key>
+    <true />
+    <key>lockScreenBackgroundColor</key>
+    <string>#ff0000</string>
+    <key>logDirectoryOSX</key>
+    <string>~/Documents</string>
+    <key>logDirectoryWin</key>
+    <string />
+    <key>mainBrowserWindowHeight</key>
+    <string>100%</string>
+    <key>mainBrowserWindowPositioning</key>
+    <integer>2</integer>
+    <key>mainBrowserWindowWidth</key>
+    <string>50%</string>
+    <key>minMacOSVersion</key>
+    <integer>4</integer>
+    <key>monitorProcesses</key>
+    <true />
+    <key>newBrowserWindowAllowAddressBar</key>
+    <false />
+    <key>newBrowserWindowAllowReload</key>
+    <true />
+    <key>newBrowserWindowByLinkBlockForeign</key>
+    <false />
+    <key>newBrowserWindowByLinkHeight</key>
+    <string>100%</string>
+    <key>newBrowserWindowByLinkPolicy</key>
+    <integer>2</integer>
+    <key>newBrowserWindowByLinkPositioning</key>
+    <integer>2</integer>
+    <key>newBrowserWindowByLinkWidth</key>
+    <string>50%</string>
+    <key>newBrowserWindowByScriptBlockForeign</key>
+    <false />
+    <key>newBrowserWindowByScriptPolicy</key>
+    <integer>2</integer>
+    <key>newBrowserWindowNavigation</key>
+    <true />
+    <key>newBrowserWindowShowReloadWarning</key>
+    <false />
+    <key>newBrowserWindowShowURL</key>
+    <integer>3</integer>
+    <key>openDownloads</key>
+    <false />
+    <key>originatorVersion</key>
+    <string>SEB_Win_2.1.1</string>
+    <key>oskBehavior</key>
+    <integer>2</integer>
+    <key>permittedProcesses</key>
+    <array>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>arguments</key>
+        <array></array>
+        <key>autostart</key>
+        <false />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>rstudio.exe</string>
+        <key>iconInTaskbar</key>
+        <true />
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>rstudio.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>path</key>
+        <string>c:\program files\rstudio</string>
+        <key>runInBackground</key>
+        <false />
+        <key>signature</key>
+        <string />
+        <key>strongKill</key>
+        <false />
+        <key>title</key>
+        <string>rstudio</string>
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>arguments</key>
+        <array></array>
+        <key>autostart</key>
+        <false />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>acrord32.exe</string>
+        <key>iconInTaskbar</key>
+        <true />
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>AcroRd32.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>path</key>
+        <string>c:\program Files (x86)\Adobe\Acrobat Reader DC\Reader\Acrord32.exe</string>
+        <key>runInBackground</key>
+        <false />
+        <key>signature</key>
+        <string />
+        <key>strongKill</key>
+        <false />
+        <key>title</key>
+        <string>AcroRd32</string>
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>arguments</key>
+        <array></array>
+        <key>autostart</key>
+        <false />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Rgui.exe</string>
+        <key>iconInTaskbar</key>
+        <true />
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string />
+        <key>os</key>
+        <integer>1</integer>
+        <key>path</key>
+        <string>C:\Program Files\IBM\SPSS Statistics\R\bin\x64</string>
+        <key>runInBackground</key>
+        <false />
+        <key>signature</key>
+        <string />
+        <key>strongKill</key>
+        <false />
+        <key>title</key>
+        <string>Rgui</string>
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>arguments</key>
+        <array></array>
+        <key>autostart</key>
+        <false />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Rgui.exe</string>
+        <key>iconInTaskbar</key>
+        <false />
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string />
+        <key>os</key>
+        <integer>1</integer>
+        <key>path</key>
+        <string>C:\Program Files\R\R-4.4.0\bin\x64</string>
+        <key>runInBackground</key>
+        <false />
+        <key>signature</key>
+        <string />
+        <key>strongKill</key>
+        <false />
+        <key>title</key>
+        <string>Rgui</string>
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <true />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>Code</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>code.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\Program Files\Microsoft VS Code</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array></array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <true />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>spyder</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>pythonw.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\anaconda3</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array>
+          <dict>
+            <key>active</key>
+            <true />
+            <key>argument</key>
+            <string>C:\ProgramData\anaconda3\cwp.py C:\ProgramData\anaconda3 C:\ProgramData\anaconda3\pythonw.exe C:\ProgramData\anaconda3\Scripts\spyder-script.py</string>
+          </dict>
+        </array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>autostart</key>
+        <true />
+        <key>iconInTaskbar</key>
+        <true />
+        <key>runInBackground</key>
+        <true />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>Jupyter</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>python.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\anaconda3</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array>
+          <dict>
+            <key>active</key>
+            <true />
+            <key>argument</key>
+            <string>C:\ProgramData\anaconda3\cwp.py C:\ProgramData\anaconda3 C:\ProgramData\anaconda3\python.exe C:\ProgramData\anaconda3\Scripts\jupyter-notebook-script.py "%USERPROFILE%/" --port 9500 --NotebookApp.token='cd604ecacfa6f59c3bd49bc841efcd9f70376a723870cfd9' --NotebookApp.password=''</string>
+          </dict>
+        </array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <true />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>Navigator</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>pythonw.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\anaconda3</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array>
+          <dict>
+            <key>active</key>
+            <true />
+            <key>argument</key>
+            <string>C:\ProgramData\anaconda3\cwp.py C:\ProgramData\anaconda3 C:\ProgramData\anaconda3\pythonw.exe C:\ProgramData\anaconda3\Scripts\anaconda-navigator-script.py</string>
+          </dict>
+        </array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <true />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>Word</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Winword.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\Microsoft\Windows\Start Menu\Programs</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array></array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <false />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>Python</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>python.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\anaconda3</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array>
+          <dict>
+            <key>active</key>
+            <true />
+            <key>argument</key>
+            <string>C:\ProgramData\anaconda3\cwp.py C:\ProgramData\anaconda3 C:\ProgramData\anaconda3\python.exe</string>
+          </dict>
+        </array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <false />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>Conda</string>
+        <key>description</key>
+        <string>called by other process</string>
+        <key>executable</key>
+        <string>conda.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\anaconda3\Scripts</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array></array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <false />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>QtWebEngineProcess</string>
+        <key>description</key>
+        <string>called from another process</string>
+        <key>executable</key>
+        <string>QtWebEngineProcess.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\anaconda3\Library\bin</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array></array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <false />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>Python</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>python.exe</string>
+        <key>originalName</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string>C:\ProgramData\anaconda3</string>
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array></array>
+        <key>signature</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <false />
+        <key>autostart</key>
+        <false />
+        <key>iconInTaskbar</key>
+        <true />
+        <key>runInBackground</key>
+        <false />
+        <key>allowUserToChooseApp</key>
+        <false />
+        <key>strongKill</key>
+        <false />
+        <key>os</key>
+        <integer>1</integer>
+        <key>title</key>
+        <string>chrome</string>
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>chrome.exe</string>
+        <key>originalName</key>
+        <string>chrome.exe</string>
+        <key>windowHandlingProcess</key>
+        <string />
+        <key>path</key>
+        <string />
+        <key>identifier</key>
+        <string />
+        <key>arguments</key>
+        <array>
+          <dict>
+            <key>active</key>
+            <true />
+            <key>argument</key>
+            <string>--app=https://moodle.gla.ac.uk/course/view.php?id=50958</string>
+          </dict>
+        </array>
+        <key>signature</key>
+        <string>607a3edaa64933e94422fc8f0c80388e0590986c</string>
+      </dict>
+    </array>
+    <key>pinEmbeddedCertificates</key>
+    <false />
+    <key>prohibitedProcesses</key>
+    <array>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Guilded.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Guilded.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>sethc.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>sethc.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>DiscordCanary.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>DiscordCanary.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>DiscordPTB.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>DiscordPTB.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>vlc.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>vlc.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Microsoft.Media.Player.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Microsoft.Media.Player.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>spotify.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>spotify.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>obs32.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>obs32.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>obs64.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>obs64.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>pcmontask.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>pcmontask.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>PCMonitorSrv.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>PCMonitorSrv.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>strwinclt.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>strwinclt.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>SRServer.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>SRServer.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>remoting_host.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>remoting_host.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>CiscoWebExStart.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>CiscoWebExStart.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>CiscoCollabHost.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>CiscoCollabHost.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>AA_v3.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>AA_v3.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>ptoneclk.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>ptoneclk.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>webexmta.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>webexmta.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>MS-Teams.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>MS-Teams.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Teams.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Teams.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>join.me.sentinel.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>join.me.sentinel.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>join.me.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>join.me.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>g2mstart.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>g2mstart.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>g2mlauncher.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>g2mlauncher.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Telegram.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Telegram.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Zoom.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Zoom.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Element.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Element.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>slack.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>slack.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>CamtasiaUtl.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>CamtasiaUtl.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>CamRecorder.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>CamRecorder.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>CamPlay.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>CamPlay.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Camtasia_Studio.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Camtasia_Studio.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>CamtasiaStudio.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>CamtasiaStudio.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Camtasia.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Camtasia.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Discord.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Discord.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>RPCSuite.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>RPCSuite.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>RPCService.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>RPCService.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>RemotePCDesktop.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>RemotePCDesktop.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>beamyourscreen-host.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>beamyourscreen-host.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>AeroAdmin.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>AeroAdmin.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Mikogo-host.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Mikogo-host.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>chromoting.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>chromoting.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>vncserverui.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>vncserverui.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>vncviewer.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>vncviewer.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>vncserver.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>vncserver.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>TeamViewer.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>TeamViewer.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>GotoMeetingWinStore.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>GotoMeetingWinStore.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>g2mcomm.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>g2mcomm.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>SkypeHost.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>SkypeHost.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>SkypeApp.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>SkypeApp.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>currentUser</key>
+        <true />
+        <key>description</key>
+        <string />
+        <key>executable</key>
+        <string>Skype.exe</string>
+        <key>identifier</key>
+        <string />
+        <key>originalName</key>
+        <string>Skype.exe</string>
+        <key>os</key>
+        <integer>1</integer>
+        <key>strongKill</key>
+        <false />
+        <key>user</key>
+        <string />
+        <key>windowHandlingProcess</key>
+        <string />
+      </dict>
+    </array>
+    <key>proxies</key>
+    <dict>
+      <key>AutoConfigurationEnabled</key>
+      <false />
+      <key>AutoConfigurationJavaScript</key>
+      <string />
+      <key>AutoConfigurationURL</key>
+      <string />
+      <key>AutoDiscoveryEnabled</key>
+      <false />
+      <key>ExceptionsList</key>
+      <array></array>
+      <key>ExcludeSimpleHostnames</key>
+      <false />
+      <key>FTPEnable</key>
+      <false />
+      <key>FTPPassive</key>
+      <true />
+      <key>FTPPassword</key>
+      <string />
+      <key>FTPPort</key>
+      <integer>21</integer>
+      <key>FTPProxy</key>
+      <string />
+      <key>FTPRequiresPassword</key>
+      <false />
+      <key>FTPUsername</key>
+      <string />
+      <key>HTTPEnable</key>
+      <false />
+      <key>HTTPPassword</key>
+      <string />
+      <key>HTTPPort</key>
+      <integer>80</integer>
+      <key>HTTPProxy</key>
+      <string />
+      <key>HTTPRequiresPassword</key>
+      <false />
+      <key>HTTPSEnable</key>
+      <false />
+      <key>HTTPSPassword</key>
+      <string />
+      <key>HTTPSPort</key>
+      <integer>443</integer>
+      <key>HTTPSProxy</key>
+      <string />
+      <key>HTTPSRequiresPassword</key>
+      <false />
+      <key>HTTPSUsername</key>
+      <string />
+      <key>HTTPUsername</key>
+      <string />
+      <key>RTSPEnable</key>
+      <false />
+      <key>RTSPPassword</key>
+      <string />
+      <key>RTSPPort</key>
+      <integer>554</integer>
+      <key>RTSPProxy</key>
+      <string />
+      <key>RTSPRequiresPassword</key>
+      <false />
+      <key>RTSPUsername</key>
+      <string />
+      <key>SOCKSEnable</key>
+      <false />
+      <key>SOCKSPassword</key>
+      <string />
+      <key>SOCKSPort</key>
+      <integer>1080</integer>
+      <key>SOCKSProxy</key>
+      <string />
+      <key>SOCKSRequiresPassword</key>
+      <false />
+      <key>SOCKSUsername</key>
+      <string />
+    </dict>
+    <key>proxySettingsPolicy</key>
+    <integer>0</integer>
+    <key>quitURL</key>
+    <string />
+    <key>quitURLConfirm</key>
+    <true />
+    <key>quitURLRestart</key>
+    <false />
+    <key>removeBrowserProfile</key>
+    <true />
+    <key>removeLocalStorage</key>
+    <false />
+    <key>restartExamPasswordProtected</key>
+    <false />
+    <key>restartExamText</key>
+    <string />
+    <key>restartExamURL</key>
+    <string />
+    <key>restartExamUseStartURL</key>
+    <true />
+    <key>sebConfigPurpose</key>
+    <integer>0</integer>
+    <key>sebMode</key>
+    <integer>0</integer>
+    <key>sebServerURL</key>
+    <string />
+    <key>sebServiceIgnore</key>
+    <true />
+    <key>sebServicePolicy</key>
+    <integer>1</integer>
+    <key>sendBrowserExamKey</key>
+    <true />
+    <key>setVmwareConfiguration</key>
+    <false />
+    <key>showApplicationLogButton</key>
+    <false />
+    <key>showInputLanguage</key>
+    <true />
+    <key>showMenuBar</key>
+    <false />
+    <key>showReloadButton</key>
+    <true />
+    <key>showReloadWarning</key>
+    <true />
+    <key>showSideMenu</key>
+    <true />
+    <key>showTaskBar</key>
+    <true />
+    <key>showTime</key>
+    <true />
+    <key>startResource</key>
+    <string />
+    <key>startURL</key>
+    <string>https://moodle.gla.ac.uk/mod/quiz/view.php?id=5489086</string>
+    <key>startURLAppendQueryParameter</key>
+    <false />
+    <key>systemAlwaysOn</key>
+    <true />
+    <key>taskBarHeight</key>
+    <integer>40</integer>
+    <key>touchOptimized</key>
+    <false />
+    <key>URLFilterEnable</key>
+    <true />
+    <key>URLFilterEnableContentFilter</key>
+    <false />
+    <key>urlFilterRegex</key>
+    <true />
+    <key>URLFilterRules</key>
+    <array>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>login.microsoftonline.com</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>*.openai.com</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>*.r-project.org</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>*.cent.gla.ac.uk</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://glasgow-stats-l1-l2.github.io/*</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://vimeo.com/*</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://das-stats5085.github.io/*</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://read.kortext.com/</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://milngavie.cent.gla.ac.uk/*</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://app.kortext.com/*</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://chatgpt.com/*</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>https://moodle.gla.ac.uk.*</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>^https://gla.ac.uk.*</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>^https://www.gla.ac.uk.*</string>
+        <key>action</key>
+        <integer>0</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>^https://moodle.gla.ac.uk/pluginfile.php/*</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://moodle.gla.ac.uk/pluginfile.php/8642755/mod_folder/content/0/chol.csv?forcedownload=1</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=-vGS7-DNwVo</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=2ash9IXGPqg</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=2iqJXKvdl6M</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=3MQJVktNU8M</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=3Z5duaja3hs</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=5RLcfl4CuqQ</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=6j-MIe5TVNo</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=77h46XSneHM</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=7WnCdM-KLHI</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=8Fpw3dDxnto</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=8q9KF8zQ16M</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=9q0Vx5vL3w4</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=A-EjFXwMMnc</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=BpY_YDzHUvY</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=E5D_h5ia3dg</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=GYeGuVaflGU</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=Gib3Wk2FFi8</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=I-fysSciPv4</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=Iy7ub1ZDQsE</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=JaO2LFMHYN8</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=L9kJNHYS1dA</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=LPJtK-xy0iE</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=LVmFXU2zmGY</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=Mhrxet84vh4</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=MoT-ArJLHgM</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=PAatyzPU1Ag</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=P_J-EKWYMTU</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=QjCv6mg8AGU</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=QvWRQMlbEbA</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=Rx46rIgBt90</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=TkSwpH0INSI</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=Ub3HzAp8w2o</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=UvnsMoFecMY</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=Y0IcTSxyrpE</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=YgGFLXR3drI</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=YmHs4ZgwRH8</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=ZfHfoF0tQhE</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=a5GimmE24pw</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=bcSXj6THEb0</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=bnAHVjv0e74</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=cDszX7tATho</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=dI3fMQqX5uc</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=e10sx5SUO6g</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=gKe3dlEh63Y</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=gct9vqW-78M</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=hyzSpku0vvA</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=i0tN6rOQF1c</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=iayLaH4JtiE</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=ixpQjKEc6XM</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=j9sCVAJ59zM</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=kHF_wwv4mfg</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=lCAKDPMTVjk</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=lXOG037t2eY</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=lncCySUY7Fs</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=mJFI4t0hFdw</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=mOAxi0Q7TbU</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=mjDbSsKkVdc</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=oxEBsUybtAw</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=pj5TENWkvvI</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=q7xp1xlx1h0</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=rJt2b_5hDGY</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=riBFiGKtly4</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=vR5C8FOQIgk</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=vRnbAYGvGR8</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=vZ42aqnfKB4</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=xl4i0iIM6C0</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://www.youtube.com/watch?v=yb9OR1LCp7U</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://github.com/UofGAnalyticsData/DPIP</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <false />
+        <key>expression</key>
+        <string>https://youtu.be/Mhrxet84vh4</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>https://anaconda.org</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>https://repo.anaconda.com</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>http://localhost:9500/</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+      <dict>
+        <key>active</key>
+        <true />
+        <key>regex</key>
+        <true />
+        <key>expression</key>
+        <string>http://localhost:9500/tree</string>
+        <key>action</key>
+        <integer>1</integer>
+      </dict>
+    </array>
+    <key>urlFilterTrustedContent</key>
+    <true />
+    <key>useAsymmetricOnlyEncryption</key>
+    <false />
+    <key>useTemporaryDownUploadDirectory</key>
+    <false />
+    <key>whitelistURLFilter</key>
+    <string>^.*?:\/\/((((login\.microsoftonline\.com)|(.*?\.login\.microsoftonline\.com)))|(((login\.microsoftonline\.com)|(.*?\.login\.microsoftonline\.com))\/.*?))(()|(\?.*?))$;^.*?:\/\/((((.*?\.cent\.gla\.ac\.uk)|(.*?\..*?\.cent\.gla\.ac\.uk)))|(((.*?\.cent\.gla\.ac\.uk)|(.*?\..*?\.cent\.gla\.ac\.uk))\/.*?))(()|(\?.*?))$;^https:\/\/((milngavie\.cent\.gla\.ac\.uk)|(.*?\.milngavie\.cent\.gla\.ac\.uk))\/((/.*?)|(/.*?))(()|(\?.*?))$;https://moodle.gla.ac.uk.*;^https://moodle.gla.ac.uk/pluginfile.php/*;^https:\/\/((moodle\.gla\.ac\.uk)|(.*?\.moodle\.gla\.ac\.uk))\//pluginfile\.php/8642755/mod_folder/content/0/chol\.csv\?forcedownload=1$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=-vGS7-DNwVo$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=2ash9IXGPqg$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=2iqJXKvdl6M$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=3MQJVktNU8M$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=3Z5duaja3hs$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=5RLcfl4CuqQ$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=6j-MIe5TVNo$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=77h46XSneHM$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=7WnCdM-KLHI$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=8Fpw3dDxnto$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=8q9KF8zQ16M$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=9q0Vx5vL3w4$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=A-EjFXwMMnc$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=BpY_YDzHUvY$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=E5D_h5ia3dg$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=GYeGuVaflGU$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=Gib3Wk2FFi8$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=I-fysSciPv4$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=Iy7ub1ZDQsE$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=JaO2LFMHYN8$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=L9kJNHYS1dA$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=LPJtK-xy0iE$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=LVmFXU2zmGY$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=Mhrxet84vh4$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=MoT-ArJLHgM$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=PAatyzPU1Ag$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=P_J-EKWYMTU$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=QjCv6mg8AGU$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=QvWRQMlbEbA$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=Rx46rIgBt90$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=TkSwpH0INSI$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=Ub3HzAp8w2o$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=UvnsMoFecMY$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=Y0IcTSxyrpE$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=YgGFLXR3drI$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=YmHs4ZgwRH8$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=ZfHfoF0tQhE$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=a5GimmE24pw$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=bcSXj6THEb0$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=bnAHVjv0e74$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=cDszX7tATho$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=dI3fMQqX5uc$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=e10sx5SUO6g$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=gKe3dlEh63Y$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=gct9vqW-78M$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=hyzSpku0vvA$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=i0tN6rOQF1c$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=iayLaH4JtiE$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=ixpQjKEc6XM$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=j9sCVAJ59zM$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=kHF_wwv4mfg$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=lCAKDPMTVjk$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=lXOG037t2eY$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=lncCySUY7Fs$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=mJFI4t0hFdw$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=mOAxi0Q7TbU$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=mjDbSsKkVdc$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=oxEBsUybtAw$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=pj5TENWkvvI$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=q7xp1xlx1h0$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=rJt2b_5hDGY$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=riBFiGKtly4$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=vR5C8FOQIgk$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=vRnbAYGvGR8$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=vZ42aqnfKB4$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=xl4i0iIM6C0$;^https:\/\/((www\.youtube\.com)|(.*?\.www\.youtube\.com))\//watch\?v=yb9OR1LCp7U$;^https:\/\/((github\.com)|(.*?\.github\.com))\//UofGAnalyticsData/DPIP(()|(\?.*?))$;^https:\/\/((youtu\.be)|(.*?\.youtu\.be))\//Mhrxet84vh4(()|(\?.*?))$;https://anaconda.org;https://repo.anaconda.com;http://localhost:9500/;http://localhost:9500/tree</string>
+    <key>zoomMode</key>
+    <integer>0</integer>
+    <key>browserWindowWebView</key>
+    <integer>3</integer>
+  </dict>
+</plist>
